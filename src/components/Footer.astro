@@ -1,7 +1,7 @@
 ---
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { siteMeta, whatsappHref, phoneHref, instagramHref, dashboardUrl } from '../lib/site';
+import { siteMeta, whatsappHref, phoneHref, instagramHref } from '../lib/site';
 import { footerNav } from '../lib/content';
 
 const year = new Date().getFullYear();
@@ -41,7 +41,5 @@ const logoSvg = readFileSync(
     <p class="footer-copy">
       © {year} {siteMeta.professionalName} Nutricionista · {siteMeta.crn} · Todos os direitos reservados
     </p>
-    <!-- Carol's dashboard on the Mac Mini (Tailscale Serve): opens only on devices in the tailnet. -->
-    <a class="footer-dashboard-link" href={dashboardUrl} rel="nofollow noreferrer">Dashboard</a>
   </div>
 </footer>
