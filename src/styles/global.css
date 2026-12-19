@@ -1612,6 +1612,19 @@ html.is-nav-menu-open {
   margin: 0;
 }
 
+.footer-dashboard-link {
+  font-size: 0.6875rem;
+  color: var(--color-chocolate);
+  opacity: 0.6;
+  text-decoration: none;
+}
+
+.footer-dashboard-link:hover,
+.footer-dashboard-link:focus-visible {
+  opacity: 1;
+  text-decoration: underline;
+}
+
 /* 6 groups — shift exactly one group so the loop lands on an identical frame. */
 @keyframes partners-marquee {
   from { transform: translateX(-16.6666666667%); }
