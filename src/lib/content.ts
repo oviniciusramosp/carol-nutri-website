@@ -136,7 +136,6 @@ export const partners = [
   { name: 'Essential', src: 'images/partners/essential.svg', width: 1920, height: 1171 },
   { name: 'Caffeine Army', src: 'images/partners/army.svg', width: 1709, height: 1171 },
   { name: 'Sycl', src: 'images/partners/sycl.svg', width: 1171, height: 1171 },
-  { name: 'Moove', src: 'images/partners/moove.svg', width: 1970, height: 1170 },
   { name: 'Legítima', src: 'images/partners/legitima.svg', width: 1330, height: 1171 },
   { name: 'Pura Vida', src: 'images/partners/pura-vida.svg', width: 2435, height: 1172 },
 ] as const;
