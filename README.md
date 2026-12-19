@@ -1,18 +1,13 @@
 # Site — Carol Nutri
 
 Site público da nutricionista. App **Astro** estático, hospedado no **GitHub Pages**.
-Independente do dashboard (Next.js na raiz) e do app do paciente (`apps/mobile`).
-
-## Por que `apps/www`
-
-Convenção de monorepo: `www` = site público de marketing; `web` seria o app logado
-(aqui o dashboard, que continua na raiz). Não usamos npm workspaces de propósito:
-o `npm ci` da VPS do dashboard não pode instalar Astro nem Expo.
+Este repositório é a **única fonte** do site. O dashboard e o app do paciente
+ficam no repositório `carol-nutri-knowledge` e não têm cópia do site.
 
 ## Estrutura
 
 ```text
-apps/www/
+.
 ├── public/                 # arquivos servidos como estão
 │   ├── images/             # logo, fotos, og-image
 │   ├── favicon.png
@@ -37,22 +32,16 @@ na segunda chamada, sobe para `src/components/`.
 
 ```bash
 nvm use
-cd apps/www
 npm install
 npm run dev          # http://localhost:4321
 npm run build        # saída em dist/
 npm run preview      # serve o dist localmente
 ```
 
-Pela raiz do repo: `npm run www:dev` / `www:build` / `www:preview`.
-
 ## GitHub Pages + domínio
 
-O site público vive no repo `oviniciusramosp/carolnutri` (só o Astro, sem dados
-de saúde). Produção: https://nutricarolagostini.com
-
-O workflow deste monorepo ([`deploy-www.yml`](../../.github/workflows/deploy-www.yml))
-é um espelho; o deploy que vai ao ar é o de `carolnutri/.github/workflows/deploy.yml`.
+Produção: https://nutricarolagostini.com (só o Astro, sem dados de saúde).
+Cada push no `main` publica pelo workflow [`deploy.yml`](.github/workflows/deploy.yml).
 
 ### DNS (Namecheap)
 
@@ -87,6 +76,7 @@ via Actions o GitHub lê o domínio nas settings, não esse arquivo.
 
 ## Tokens
 
-As cores em `src/styles/global.css` espelham `src/app/globals.css` do dashboard.
+As cores em `src/styles/global.css` espelham o `@theme` de `src/app/globals.css`
+no dashboard (`carol-nutri-knowledge`).
 Não inventar hex no componente — token primeiro, depois a classe Tailwind
 (`bg-almond`, `text-coffee`, `border-taupe`).
