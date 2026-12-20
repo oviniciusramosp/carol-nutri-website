@@ -628,6 +628,22 @@ html.is-nav-menu-open {
   color: var(--color-chocolate);
 }
 
+.seo-prose p a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.seo-list {
+  list-style: disc;
+  margin: 0 0 1.25rem;
+  padding-left: 1.25rem;
+}
+
+.seo-list li {
+  margin-bottom: 0.5rem;
+}
+
 .seo-prose h2 {
   font-family: var(--font-display);
   font-weight: 300;
