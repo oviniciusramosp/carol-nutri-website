@@ -1,0 +1,187 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import SeoArticle from '../components/SeoArticle.astro';
+import { instagramHref, siteMeta, whatsappHref } from '../lib/site';
+
+// Linked from App Store Connect only: on purpose, no link in the header or footer.
+// TODO: the controller's CNPJ (or CPF, if Carol works as a natural person) and a
+// privacy e-mail are not on the site yet. WhatsApp is the request channel until
+// Carol provides them; then add both to the "Quem cuida dos seus dados" section.
+const lastUpdated = '20 de dezembro de 2026';
+const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobre os meus dados (LGPD).');
+---
+
+<BaseLayout
+  fullTitle={`Política de Privacidade | ${siteMeta.professionalName}`}
+  description={`Como ${siteMeta.professionalName} (${siteMeta.crn}) trata os seus dados no app de acompanhamento nutricional e neste site, de acordo com a LGPD.`}
+>
+  <SeoArticle eyebrow="Privacidade" heading="Política de Privacidade" cta={false}>
+    <p>Última atualização: {lastUpdated}.</p>
+    <p>
+      Esta política explica quais dados o app de acompanhamento da {siteMeta.professionalName}{' '}
+      coleta, por que coleta, com quem eles são compartilhados e como você controla tudo isso.
+      Ela segue a Lei Geral de Proteção de Dados (Lei nº 13.709/2018, a LGPD).
+    </p>
+
+    <h2>Quem cuida dos seus dados</h2>
+    <p>
+      A controladora dos dados é {siteMeta.professionalName}, nutricionista ({siteMeta.crn}),
+      com atendimento em {siteMeta.city}, {siteMeta.region}, e online. Ela mesma é a pessoa
+      responsável por responder aos seus pedidos sobre privacidade, pelo WhatsApp{' '}
+      <a href={privacyRequestHref} target="_blank" rel="noreferrer">{siteMeta.phoneDisplay}</a>.
+    </p>
+
+    <h2>Para quem é o app</h2>
+    <p>
+      O app é feito para os pacientes da {siteMeta.professionalName}. A conta é criada por ela,
+      durante o acompanhamento. Sem conta, qualquer pessoa pode ver o Feed com os conteúdos que
+      ela publica; nesse modo o app não pede nem guarda nenhum dado pessoal.
+    </p>
+
+    <h2>O que o app coleta</h2>
+    <ul class="seo-list">
+      <li>Nome, sobrenome, e-mail e a senha de acesso (a senha é guardada cifrada, ninguém a vê).</li>
+      <li>Foto de perfil, se você escolher uma.</li>
+      <li>
+        O seu plano: dietas, substituições e metas que a {siteMeta.professionalName} prepara
+        para você, e as metas que você marca como cumpridas.
+      </li>
+      <li>A água que você registra ao longo do dia.</li>
+      <li>O diário alimentar: os textos e as fotos das refeições que você envia.</li>
+    </ul>
+    <p>
+      O app não coleta a sua localização, os seus contatos nem identificadores de publicidade,
+      e não usa ferramentas de rastreamento ou de análise de terceiros.
+    </p>
+
+    <h2>O que fica só no seu iPhone</h2>
+    <ul class="seo-list">
+      <li>
+        Apple Saúde: se você permitir, o app lê dados como peso, altura, composição corporal,
+        passos, energia ativa, tempo de exercício, frequência cardíaca de repouso e sono para
+        mostrar o seu resumo, e grava no Saúde a água e os macronutrientes das refeições que você
+        registra. Esses dados ficam no aparelho: o app não os envia para o servidor nem para a{' '}
+        {siteMeta.professionalName}. Você pode mudar essa permissão a qualquer momento em
+        Ajustes → Saúde.
+      </li>
+      <li>
+        Siri e Atalhos: os pedidos de voz são tratados pela Apple, conforme a política dela. O app
+        só recebe a ação pedida (por exemplo, registrar um copo de água) e a trata como se você
+        tivesse tocado na tela.
+      </li>
+      <li>
+        Leitura de cardápio e sugestões de refeição: usam a Apple Intelligence no próprio
+        aparelho. A foto do cardápio e o texto lido nela não saem do seu iPhone.
+      </li>
+      <li>
+        Para funcionar sem internet, o app guarda no aparelho uma cópia do seu plano e a sua
+        sessão, protegidas pelo sistema. Ao sair da conta, essa cópia é apagada.
+      </li>
+    </ul>
+    <p>
+      Nenhum dado do Apple Saúde é usado para publicidade, vendido ou compartilhado com terceiros,
+      nem guardado no iCloud pelo app.
+    </p>
+
+    <h2>Para que os dados são usados</h2>
+    <p>
+      Só para o seu acompanhamento nutricional: montar e ajustar o seu plano, acompanhar a sua
+      evolução e conversar com você sobre ele. Não há anúncios, os dados não são vendidos e não
+      são usados para traçar perfil de consumo.
+    </p>
+
+    <h2>Base legal</h2>
+    <p>
+      Informações de alimentação, corpo e saúde são dados pessoais sensíveis. Elas são tratadas
+      com base no seu consentimento, dado ao criar a conta e ao permitir cada recurso do aparelho
+      (art. 11, I, da LGPD), e para a tutela da sua saúde em procedimento feito por profissional
+      de saúde (art. 11, II, f). O registro do atendimento é mantido também para cumprir as
+      obrigações legais e éticas da profissão (art. 11, II, a).
+    </p>
+
+    <h2>Com quem os dados são compartilhados</h2>
+    <p>Os dados não são vendidos nem cedidos. Eles passam apenas por serviços que operam em nome da {siteMeta.professionalName}:</p>
+    <ul class="seo-list">
+      <li>
+        Supabase: guarda a conta, o plano, o diário e as fotos, em servidores em São Paulo
+        (região sa-east-1 da Amazon Web Services), com acesso restrito por conta.
+      </li>
+      <li>
+        Anthropic (Claude), nos Estados Unidos: a {siteMeta.professionalName} usa o assistente
+        de IA Claude para ajudar a montar as dietas. Nesse uso ele lê dados do acompanhamento que
+        ela mantém (ficha, consultas, metas e anotações). A decisão sobre o seu plano é sempre da
+        nutricionista.
+      </li>
+      <li>
+        Notion e WebDiet: ferramentas que ela usa para organizar o prontuário e as dietas. O
+        Notion fica nos Estados Unidos.
+      </li>
+    </ul>
+    <p>
+      Quando um serviço fica fora do Brasil, a transferência segue o art. 33 da LGPD, com
+      contratos que exigem proteção equivalente. Os dados também podem ser entregues a
+      autoridades quando a lei exigir.
+    </p>
+
+    <h2>Por quanto tempo ficam guardados</h2>
+    <p>
+      Os dados do app ficam guardados enquanto a sua conta existir. O prontuário do atendimento
+      (consultas, avaliações, anotações e dietas) é mantido pelo prazo exigido para registros de
+      saúde, de no mínimo 20 anos a partir do último registro (Lei nº 13.787/2018), mesmo depois
+      que você excluir a conta.
+    </p>
+
+    <h2>Como excluir a sua conta</h2>
+    <p>
+      No app, vá em Perfil → Excluir minha conta e confirme com a sua senha. Isso apaga na hora o
+      seu acesso e tudo o que você criou no app: o diário com as fotos, a foto de perfil, as metas
+      marcadas, a água registrada e os dados do seu perfil no app. A{' '}
+      {siteMeta.professionalName} continua com o prontuário do atendimento, pelo prazo legal
+      acima, mas ele deixa de estar ligado a qualquer conta. Se quiser voltar a usar o app, ela
+      pode criar um novo acesso para você.
+    </p>
+
+    <h2>Os seus direitos</h2>
+    <p>Pela LGPD (art. 18), você pode, a qualquer momento:</p>
+    <ul class="seo-list">
+      <li>confirmar se os seus dados são tratados e ter acesso a eles;</li>
+      <li>corrigir dados incompletos, inexatos ou desatualizados;</li>
+      <li>pedir a anonimização, o bloqueio ou a eliminação de dados desnecessários ou excessivos;</li>
+      <li>pedir a portabilidade dos seus dados;</li>
+      <li>saber com quem eles foram compartilhados;</li>
+      <li>retirar o consentimento e pedir a eliminação dos dados tratados com base nele, ressalvado o prontuário que a lei manda guardar;</li>
+      <li>reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</li>
+    </ul>
+    <p>
+      Para exercer qualquer um deles, fale com a {siteMeta.professionalName} pelo{' '}
+      <a href={privacyRequestHref} target="_blank" rel="noreferrer">WhatsApp {siteMeta.phoneDisplay}</a>.
+      A resposta vem em até 15 dias.
+    </p>
+
+    <h2>Crianças e adolescentes</h2>
+    <p>
+      Pacientes com menos de 18 anos só usam o app com a autorização e o acompanhamento do
+      responsável legal, que dá o consentimento em nome deles (art. 14 da LGPD).
+    </p>
+
+    <h2>Segurança</h2>
+    <p>
+      Os dados trafegam sempre cifrados (HTTPS). No servidor, cada paciente só consegue ler os
+      próprios dados, e só a {siteMeta.professionalName} tem acesso ao painel de atendimento.
+    </p>
+
+    <h2>Este site</h2>
+    <p>
+      O site {siteMeta.name} não usa cookies. Ele conta visitas de forma anônima com o GoatCounter,
+      que não identifica quem visita. Ao chamar no WhatsApp ou no{' '}
+      <a href={instagramHref()} target="_blank" rel="noreferrer">Instagram</a>, vale a política
+      de privacidade desses serviços.
+    </p>
+
+    <h2>Mudanças nesta política</h2>
+    <p>
+      Se esta política mudar, a data no topo da página é atualizada. Mudanças importantes são
+      avisadas também aos pacientes.
+    </p>
+  </SeoArticle>
+</BaseLayout>
