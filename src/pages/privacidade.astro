@@ -7,7 +7,7 @@ import { instagramHref, siteMeta, whatsappHref } from '../lib/site';
 // TODO: the controller's CNPJ (or CPF, if Carol works as a natural person) and a
 // privacy e-mail are not on the site yet. WhatsApp is the request channel until
 // Carol provides them; then add both to the "Quem cuida dos seus dados" section.
-const lastUpdated = '20 de dezembro de 2026';
+const lastUpdated = '22 de dezembro de 2026';
 const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobre os meus dados (LGPD).');
 ---
 
@@ -48,6 +48,10 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
       </li>
       <li>A água que você registra ao longo do dia.</li>
       <li>O diário alimentar: os textos e as fotos das refeições que você envia.</li>
+      <li>
+        Se você ativar as notificações: um identificador do seu aparelho, usado só para entregá-las,
+        e os tipos de aviso que você escolheu receber. Ele é apagado ao desativar ou sair da conta.
+      </li>
     </ul>
     <p>
       O app não coleta a sua localização, os seus contatos nem identificadores de publicidade,
@@ -73,6 +77,7 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
         Leitura de cardápio e sugestões de refeição: usam a Apple Intelligence no próprio
         aparelho. A foto do cardápio e o texto lido nela não saem do seu iPhone.
       </li>
+      <li>Lembretes de água: os horários que você escolhe e os avisos são criados no próprio aparelho.</li>
       <li>
         Para funcionar sem internet, o app guarda no aparelho uma cópia do seu plano e a sua
         sessão, protegidas pelo sistema. Ao sair da conta, essa cópia é apagada.
@@ -111,6 +116,10 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
         de IA Claude para ajudar a montar as dietas. Nesse uso ele lê dados do acompanhamento que
         ela mantém (ficha, consultas, metas e anotações). A decisão sobre o seu plano é sempre da
         nutricionista.
+      </li>
+      <li>
+        Expo e Apple, nos Estados Unidos: entregam as notificações no seu aparelho. Recebem o
+        identificador do aparelho e o texto do aviso.
       </li>
       <li>
         Notion e WebDiet: ferramentas que ela usa para organizar o prontuário e as dietas. O
