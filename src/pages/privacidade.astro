@@ -7,7 +7,7 @@ import { instagramHref, siteMeta, whatsappHref } from '../lib/site';
 // TODO: the controller's CNPJ (or CPF, if Carol works as a natural person) and a
 // privacy e-mail are not on the site yet. WhatsApp is the request channel until
 // Carol provides them; then add both to the "Quem cuida dos seus dados" section.
-const lastUpdated = '22 de dezembro de 2026';
+const lastUpdated = '23 de dezembro de 2026';
 const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobre os meus dados (LGPD).');
 ---
 
@@ -51,6 +51,12 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
       <li>
         Se você ativar as notificações: um identificador do seu aparelho, usado só para entregá-las,
         e os tipos de aviso que você escolheu receber. Ele é apagado ao desativar ou sair da conta.
+      </li>
+      <li>
+        Quando algo falha no app: um registro técnico do erro, com a etapa e a tela em que
+        aconteceu, o tipo do erro, a versão do app e do iOS, a hora e quantas vezes se repetiu.
+        Ele não leva o seu nome nem o que você escreveu, e não é ligado à sua conta. Serve só para
+        corrigir o problema e é apagado depois de 30 dias sem o erro se repetir.
       </li>
     </ul>
     <p>
@@ -116,6 +122,10 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
         de IA Claude para ajudar a montar as dietas. Nesse uso ele lê dados do acompanhamento que
         ela mantém (ficha, consultas, metas e anotações). A decisão sobre o seu plano é sempre da
         nutricionista.
+      </li>
+      <li>
+        GitHub, nos Estados Unidos: recebe os registros técnicos de erro descritos acima, para o
+        conserto ser acompanhado. Eles não têm dados seus.
       </li>
       <li>
         Expo e Apple, nos Estados Unidos: entregam as notificações no seu aparelho. Recebem o
