@@ -51,10 +51,11 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
       <li>
         Os produtos que você abre na avaliação de produtos: o código de barras, o nome, a marca, a
         nota calculada pelo app e a data. Se o produto não estiver na base, também vai o que você
-        preencher do rótulo, mesmo que pare no meio. Se você reportar um problema em um produto, vai
+        preencher do rótulo, mesmo que pare no meio, e a foto da embalagem, se você adicionar uma no
+        cadastro. Se você reportar um problema em um produto, vai
         também o motivo. A {siteMeta.professionalName} vê essa lista com o seu nome, para avaliar os
         produtos e orientar você. Quando ela aprova um produto que você cadastrou, as informações do
-        rótulo aparecem para os outros pacientes, sem o seu nome.
+        rótulo e a foto da embalagem aparecem para os outros pacientes, sem o seu nome.
       </li>
       <li>
         Se você ativar as notificações: um identificador do seu aparelho, usado só para entregá-las,
@@ -100,8 +101,8 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
         aparelho. A foto do cardápio e o texto lido nela não saem do seu iPhone.
       </li>
       <li>
-        Fotos de produtos e de rótulos: são lidas no próprio aparelho, para achar o produto ou
-        preencher o cadastro, e não saem do seu iPhone.
+        Fotos para achar um produto ou ler o rótulo: são lidas no próprio aparelho e não saem do seu
+        iPhone. Só a foto que você adiciona em Foto da Embalagem é enviada.
       </li>
       <li>Lembretes de água: os horários que você escolhe e os avisos são criados no próprio aparelho.</li>
       <li>
@@ -134,8 +135,13 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
     <p>Os dados não são vendidos nem cedidos. Eles passam apenas por serviços que operam em nome da {siteMeta.professionalName}:</p>
     <ul class="seo-list">
       <li>
-        Supabase: guarda a conta, o plano, o diário, as fotos e os dados de saúde que você compartilhar, em servidores em São Paulo
+        Supabase: guarda a conta, o plano, os textos do diário e os dados de saúde que você compartilhar, em servidores em São Paulo
         (região sa-east-1 da Amazon Web Services), com acesso restrito por conta.
+      </li>
+      <li>
+        Cloudflare: guarda as suas fotos (perfil, diário e embalagens de produtos) em um espaço
+        privado, aberto só por links temporários, e hospeda o painel em que a
+        {siteMeta.professionalName} trabalha.
       </li>
       <li>
         Anthropic (Claude), nos Estados Unidos: a {siteMeta.professionalName} usa o assistente
@@ -185,7 +191,7 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
       que você compartilhou, a sua foto de perfil e o seu acesso ao app (e-mail e senha). A {siteMeta.professionalName} continua com o
       seu prontuário (consultas, avaliações, dietas, anotações e as metas que ela definiu), pelo
       prazo legal acima, porque a nutricionista é obrigada a guardá-lo. Os produtos que você abriu ou
-      cadastrou e os problemas que reportou neles também continuam com ela, mas perdem o seu nome e
+      cadastrou, com a foto da embalagem, e os problemas que reportou neles também continuam com ela, mas perdem o seu nome e
       a ligação com você. Os dados que estão no
       Apple Saúde, no seu iPhone, não são afetados. Se quiser voltar a usar o app, ela pode criar um
       novo acesso para você.
