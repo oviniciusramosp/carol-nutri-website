@@ -53,6 +53,12 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
         e os tipos de aviso que você escolheu receber. Ele é apagado ao desativar ou sair da conta.
       </li>
       <li>
+        Dados do app Saúde, só se você ligar "Compartilhar com a Carol" no app: as suas noites de
+        sono (horários de dormir e acordar, tempo dormido e quantas vezes você acordou), as
+        calorias que você queimou por dia e os seus treinos. Essa opção vem desligada. Ao desligar,
+        o que foi enviado é apagado na hora.
+      </li>
+      <li>
         Quando algo falha no app: um registro técnico do erro, com a etapa e a tela em que
         aconteceu, o tipo do erro, a versão do app e do iOS, a hora e quantas vezes se repetiu.
         Ele não leva o seu nome nem o que você escreveu, e não é ligado à sua conta. Serve só para
@@ -68,10 +74,11 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
     <ul class="seo-list">
       <li>
         Apple Saúde: se você permitir, o app lê dados como peso, altura, composição corporal,
-        passos, energia ativa, tempo de exercício, frequência cardíaca de repouso e sono para
-        mostrar o seu resumo, e grava no Saúde a água e os macronutrientes das refeições que você
-        registra. Esses dados ficam no aparelho: o app não os envia para o servidor nem para a{' '}
-        {siteMeta.professionalName}. Você pode mudar essa permissão a qualquer momento em
+        passos, energia ativa, treinos, tempo de exercício, frequência cardíaca de repouso e sono
+        para mostrar o seu resumo, e grava no Saúde a água e os macronutrientes das refeições que você
+        registra. Esses dados ficam no aparelho. A única exceção é o que você decidir compartilhar:
+        o sono, as calorias queimadas e os treinos vão para a {siteMeta.professionalName} só
+        enquanto "Compartilhar com a Carol" estiver ligado. Você pode mudar essa permissão a qualquer momento em
         Ajustes → Saúde.
       </li>
       <li>
@@ -114,7 +121,7 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
     <p>Os dados não são vendidos nem cedidos. Eles passam apenas por serviços que operam em nome da {siteMeta.professionalName}:</p>
     <ul class="seo-list">
       <li>
-        Supabase: guarda a conta, o plano, o diário e as fotos, em servidores em São Paulo
+        Supabase: guarda a conta, o plano, o diário, as fotos e os dados de saúde que você compartilhar, em servidores em São Paulo
         (região sa-east-1 da Amazon Web Services), com acesso restrito por conta.
       </li>
       <li>
@@ -154,11 +161,11 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
     <p>
       No app, vá em Perfil → Excluir Conta, digite a sua senha e confirme. A exclusão acontece na
       hora e não pode ser desfeita. Ela apaga o seu diário, com as fotos e os comentários da{' '}
-      {siteMeta.professionalName} sobre ele, as suas marcações de metas e de água, a sua foto de
-      perfil e o seu acesso ao app (e-mail e senha). A {siteMeta.professionalName} continua com o
+      {siteMeta.professionalName} sobre ele, as suas marcações de metas e de água, os dados de saúde
+      que você compartilhou, a sua foto de perfil e o seu acesso ao app (e-mail e senha). A {siteMeta.professionalName} continua com o
       seu prontuário (consultas, avaliações, dietas, anotações e as metas que ela definiu), pelo
-      prazo legal acima, porque a nutricionista é obrigada a guardá-lo. Os dados do Apple Saúde
-      ficam só no seu iPhone e não são afetados. Se quiser voltar a usar o app, ela pode criar um
+      prazo legal acima, porque a nutricionista é obrigada a guardá-lo. Os dados que estão no
+      Apple Saúde, no seu iPhone, não são afetados. Se quiser voltar a usar o app, ela pode criar um
       novo acesso para você.
     </p>
 
