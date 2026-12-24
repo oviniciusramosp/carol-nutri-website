@@ -49,6 +49,11 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
       <li>A água que você registra ao longo do dia.</li>
       <li>O diário alimentar: os textos e as fotos das refeições que você envia.</li>
       <li>
+        As fotos da sua evolução, só se você as enviar: a imagem, o dia em que foi tirada e, no modo
+        automático, a pose. Só você e a {siteMeta.professionalName} podem vê-las, e você pode apagar cada uma quando
+        quiser. No modo automático, o app tira as fotos e nada é enviado antes de você conferir.
+      </li>
+      <li>
         Os produtos que você abre na avaliação de produtos: o código de barras, o nome, a marca, a
         nota calculada pelo app e a data. Se o produto não estiver na base, também vai o que você
         preencher do rótulo, mesmo que pare no meio, e a foto da embalagem, se você adicionar uma no
@@ -139,7 +144,7 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
         (região sa-east-1 da Amazon Web Services), com acesso restrito por conta.
       </li>
       <li>
-        Cloudflare: guarda as suas fotos (perfil, diário e embalagens de produtos) em um espaço
+        Cloudflare: guarda as suas fotos (perfil, diário, evolução e embalagens de produtos) em um espaço
         privado, aberto só por links temporários, e hospeda o painel em que a
         {siteMeta.professionalName} trabalha.
       </li>
@@ -188,8 +193,8 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
       No app, vá em Perfil → Excluir Conta, digite a sua senha e confirme. A exclusão acontece na
       hora e não pode ser desfeita. Ela apaga o seu diário, com as fotos e os comentários da{' '}
       {siteMeta.professionalName} sobre ele, as suas marcações de metas e de água, os dados de saúde
-      que você compartilhou, a sua foto de perfil e o seu acesso ao app (e-mail e senha). A {siteMeta.professionalName} continua com o
-      seu prontuário (consultas, avaliações, dietas, anotações e as metas que ela definiu), pelo
+      que você compartilhou, as fotos da evolução que você enviou pelo app, a sua foto de perfil e o seu acesso ao app (e-mail e senha). A {siteMeta.professionalName} continua com o
+      seu prontuário (consultas, com as fotos tiradas no consultório, avaliações, dietas, anotações e as metas que ela definiu), pelo
       prazo legal acima, porque a nutricionista é obrigada a guardá-lo. Os produtos que você abriu ou
       cadastrou, com a foto da embalagem, e os problemas que reportou neles também continuam com ela, mas perdem o seu nome e
       a ligação com você. Os dados que estão no
