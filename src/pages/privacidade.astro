@@ -7,7 +7,7 @@ import { instagramHref, siteMeta, whatsappHref } from '../lib/site';
 // TODO: the controller's CNPJ (or CPF, if Carol works as a natural person) and a
 // privacy e-mail are not on the site yet. WhatsApp is the request channel until
 // Carol provides them; then add both to the "Quem cuida dos seus dados" section.
-const lastUpdated = '23 de dezembro de 2026';
+const lastUpdated = '24 de dezembro de 2026';
 const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobre os meus dados (LGPD).');
 ---
 
@@ -49,6 +49,14 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
       <li>A água que você registra ao longo do dia.</li>
       <li>O diário alimentar: os textos e as fotos das refeições que você envia.</li>
       <li>
+        Os produtos que você abre na avaliação de produtos: o código de barras, o nome, a marca, a
+        nota calculada pelo app e a data. Se o produto não estiver na base, também vai o que você
+        preencher do rótulo, mesmo que pare no meio. Se você reportar um problema em um produto, vai
+        também o motivo. A {siteMeta.professionalName} vê essa lista com o seu nome, para avaliar os
+        produtos e orientar você. Quando ela aprova um produto que você cadastrou, as informações do
+        rótulo aparecem para os outros pacientes, sem o seu nome.
+      </li>
+      <li>
         Se você ativar as notificações: um identificador do seu aparelho, usado só para entregá-las,
         e os tipos de aviso que você escolheu receber. Ele é apagado ao desativar ou sair da conta.
       </li>
@@ -89,6 +97,10 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
       <li>
         Leitura de cardápio e sugestões de refeição: usam a Apple Intelligence no próprio
         aparelho. A foto do cardápio e o texto lido nela não saem do seu iPhone.
+      </li>
+      <li>
+        Fotos de produtos e de rótulos: são lidas no próprio aparelho, para achar o produto ou
+        preencher o cadastro, e não saem do seu iPhone.
       </li>
       <li>Lembretes de água: os horários que você escolhe e os avisos são criados no próprio aparelho.</li>
       <li>
@@ -144,6 +156,12 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
       </li>
     </ul>
     <p>
+      A avaliação de produtos consulta o Open Food Facts, uma base pública e colaborativa mantida
+      por uma associação na França. O seu aparelho envia direto para ela só o código de barras ou as
+      palavras que você buscou. Como em qualquer acesso à internet, ela também recebe o endereço IP
+      da sua conexão. O seu nome, a sua conta e os seus dados de saúde não são enviados.
+    </p>
+    <p>
       Quando um serviço fica fora do Brasil, a transferência segue o art. 33 da LGPD, com
       contratos que exigem proteção equivalente. Os dados também podem ser entregues a
       autoridades quando a lei exigir.
@@ -162,7 +180,8 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
       No app, vá em Perfil → Excluir Conta, digite a sua senha e confirme. A exclusão acontece na
       hora e não pode ser desfeita. Ela apaga o seu diário, com as fotos e os comentários da{' '}
       {siteMeta.professionalName} sobre ele, as suas marcações de metas e de água, os dados de saúde
-      que você compartilhou, a sua foto de perfil e o seu acesso ao app (e-mail e senha). A {siteMeta.professionalName} continua com o
+      que você compartilhou, os produtos que você abriu ou cadastrou, os problemas que você reportou
+      neles, a sua foto de perfil e o seu acesso ao app (e-mail e senha). A {siteMeta.professionalName} continua com o
       seu prontuário (consultas, avaliações, dietas, anotações e as metas que ela definiu), pelo
       prazo legal acima, porque a nutricionista é obrigada a guardá-lo. Os dados que estão no
       Apple Saúde, no seu iPhone, não são afetados. Se quiser voltar a usar o app, ela pode criar um
