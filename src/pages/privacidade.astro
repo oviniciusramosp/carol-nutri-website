@@ -54,6 +54,11 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
         quiser. No modo automático, o app tira as fotos e nada é enviado antes de você conferir.
       </li>
       <li>
+        Os exames laboratoriais que você envia, em PDF ou em fotos, e o recado que você escrever junto.
+        No app, só você e a {siteMeta.professionalName} têm acesso a eles. Você pode apagar um exame
+        até ela abrir. Depois disso, peça a ela.
+      </li>
+      <li>
         Os produtos que você abre na avaliação de produtos: o código de barras, o nome, a marca, a
         nota calculada pelo app e a data. Se o produto não estiver na base, também vai o que você
         preencher do rótulo, mesmo que pare no meio, e a foto da embalagem, se você adicionar uma no
@@ -144,14 +149,18 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
         (região sa-east-1 da Amazon Web Services), com acesso restrito por conta.
       </li>
       <li>
-        Cloudflare: guarda as suas fotos (perfil, diário, evolução e embalagens de produtos) em um espaço
+        Cloudflare: guarda as suas fotos (perfil, diário, evolução e embalagens de produtos) e os seus exames em um espaço
         privado, aberto só por links temporários, e hospeda o painel em que a
-        {siteMeta.professionalName} trabalha.
+        {siteMeta.professionalName} trabalha. Quando ela pede, uma inteligência
+        artificial da Cloudflare lê o exame e copia os resultados para uma tabela, que ela confere. Em
+        um PDF com texto, os campos de nome, nascimento e documentos são retirados antes. Em um exame
+        em foto, a página vai inteira. Também vão o seu sexo e a sua idade. A Cloudflare não usa esse
+        conteúdo para treinar modelos.
       </li>
       <li>
         Anthropic (Claude), nos Estados Unidos: a {siteMeta.professionalName} usa o assistente
         de IA Claude para ajudar a montar as dietas. Nesse uso ele lê dados do acompanhamento que
-        ela mantém (ficha, consultas, metas e anotações). A decisão sobre o seu plano é sempre da
+        ela mantém (ficha, consultas, exames, metas e anotações). A decisão sobre o seu plano é sempre da
         nutricionista.
       </li>
       <li>
@@ -193,7 +202,7 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
       No app, vá em Perfil → Excluir Conta, digite a sua senha e confirme. A exclusão acontece na
       hora e não pode ser desfeita. Ela apaga o seu diário, com as fotos e os comentários da{' '}
       {siteMeta.professionalName} sobre ele, as suas marcações de metas e de água, os dados de saúde
-      que você compartilhou, as fotos da evolução que você enviou pelo app, a sua foto de perfil e o seu acesso ao app (e-mail e senha). A {siteMeta.professionalName} continua com o
+      que você compartilhou, as fotos da evolução e os exames que você enviou pelo app, a sua foto de perfil e o seu acesso ao app (e-mail e senha). A {siteMeta.professionalName} continua com o
       seu prontuário (consultas, com as fotos tiradas no consultório, avaliações, dietas, anotações e as metas que ela definiu), pelo
       prazo legal acima, porque a nutricionista é obrigada a guardá-lo. Os produtos que você abriu ou
       cadastrou, com a foto da embalagem, e os problemas que reportou neles também continuam com ela, mas perdem o seu nome e
