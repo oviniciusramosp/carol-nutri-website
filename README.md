@@ -43,19 +43,20 @@ npm run preview      # serve o dist localmente
 Produção: https://nutricarolagostini.com (só o Astro, sem dados de saúde).
 Cada push no `main` publica pelo workflow [`deploy.yml`](.github/workflows/deploy.yml).
 
-### DNS (Namecheap)
+### DNS (Cloudflare)
 
-Nameservers: Namecheap BasicDNS (`dns1` / `dns2.registrar-servers.com`).
+O domínio é registrado na Namecheap, e o DNS fica na Cloudflare desde 2026-12-25
+(conta oviniciusramos, plano Free; nameservers `gannon` / `melinda.ns.cloudflare.com`).
+Edite os registros na Cloudflare: os que continuam na Namecheap não valem mais e só
+servem para voltar atrás.
 Canonical: apex. `www` redireciona via GitHub Pages.
 
-**Apagar** (conflitam com o GitHub): o `A` de `@` para o parking
-(`162.255.119.121`), o `CNAME` de `www` para `parkingpage.namecheap.com`,
-e qualquer **URL Redirect** de `@` ou `www`.
+Os registros do site ficam em **DNS only** (nuvem cinza): com o proxy ligado, o GitHub
+pode não conseguir renovar o certificado. O subdomínio `fotos` é do app e do dashboard
+(`docs/cloudflare.md` no `carol-nutri-knowledge`).
 
-**Manter:** MX `eforward*.registrar-servers.com` e o TXT de SPF — é o
-encaminhamento de e-mail da Namecheap.
-
-**Criar:**
+Não há encaminhamento de e-mail no domínio. Os MX `eforward*.registrar-servers.com` e o
+SPF vieram da Namecheap sem nenhum endereço cadastrado; troque-os se um dia houver e-mail.
 
 | Type | Host | Value | TTL |
 | --- | --- | --- | --- |
