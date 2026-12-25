@@ -146,13 +146,14 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
     <ul class="seo-list">
       <li>
         Supabase: guarda a conta, o plano, os textos do diário e os dados de saúde que você compartilhar, em servidores em São Paulo
-        (região sa-east-1 da Amazon Web Services), com acesso restrito por conta.
+        (região sa-east-1 da Amazon Web Services), com acesso restrito por conta. Guarda também uma segunda cópia, criptografada, das suas fotos e
+        dos seus exames.
       </li>
       <li>
         Cloudflare: guarda as suas fotos (perfil, diário, evolução e embalagens de produtos) e os seus exames em um espaço
         privado, aberto só por links temporários, e hospeda o painel em que a
         {siteMeta.professionalName} trabalha. Guarda também uma cópia de segurança diária dos
-        dados, criptografada, que não inclui as fotos nem os exames. Quando ela pede, uma inteligência
+        dados que ficam no Supabase, criptografada. Quando ela pede, uma inteligência
         artificial da Cloudflare lê o exame e copia os resultados para uma tabela, que ela confere. Em
         um PDF com texto, os campos de nome, nascimento e documentos são retirados antes. Em um exame
         em foto, a página vai inteira. Também vão o seu sexo e a sua idade. A Cloudflare não usa esse
@@ -198,8 +199,8 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
       que você excluir a conta.
     </p>
     <p>
-      As cópias de segurança são apagadas depois de 35 dias. Por isso, o que você excluir pode
-      continuar nelas, criptografado, até esse prazo.
+      O que você excluir, incluindo fotos e exames, pode continuar nas cópias de segurança,
+      criptografado, por até 35 dias. Depois disso, é apagado delas também.
     </p>
 
     <h2>Como excluir a sua conta</h2>
