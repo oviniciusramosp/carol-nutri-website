@@ -7,7 +7,7 @@ import { instagramHref, siteMeta, whatsappHref } from '../lib/site';
 // TODO: the controller's CNPJ (or CPF, if Carol works as a natural person) and a
 // privacy e-mail are not on the site yet. WhatsApp is the request channel until
 // Carol provides them; then add both to the "Quem cuida dos seus dados" section.
-const lastUpdated = '24 de dezembro de 2026';
+const lastUpdated = '25 de dezembro de 2026';
 const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobre os meus dados (LGPD).');
 ---
 
@@ -151,7 +151,8 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
       <li>
         Cloudflare: guarda as suas fotos (perfil, diário, evolução e embalagens de produtos) e os seus exames em um espaço
         privado, aberto só por links temporários, e hospeda o painel em que a
-        {siteMeta.professionalName} trabalha. Quando ela pede, uma inteligência
+        {siteMeta.professionalName} trabalha. Guarda também uma cópia de segurança diária dos
+        dados, criptografada, que não inclui as fotos nem os exames. Quando ela pede, uma inteligência
         artificial da Cloudflare lê o exame e copia os resultados para uma tabela, que ela confere. Em
         um PDF com texto, os campos de nome, nascimento e documentos são retirados antes. Em um exame
         em foto, a página vai inteira. Também vão o seu sexo e a sua idade. A Cloudflare não usa esse
@@ -195,6 +196,10 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
       (consultas, avaliações, dietas, anotações e as metas que ela definiu) é mantido pelo prazo exigido para registros de
       saúde, de no mínimo 20 anos a partir do último registro (Lei nº 13.787/2018), mesmo depois
       que você excluir a conta.
+    </p>
+    <p>
+      As cópias de segurança são apagadas depois de 35 dias. Por isso, o que você excluir pode
+      continuar nelas, criptografado, até esse prazo.
     </p>
 
     <h2>Como excluir a sua conta</h2>
