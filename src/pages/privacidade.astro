@@ -7,7 +7,7 @@ import { instagramHref, siteMeta, whatsappHref } from '../lib/site';
 // TODO: the controller's CNPJ (or CPF, if Carol works as a natural person) and a
 // privacy e-mail are not on the site yet. WhatsApp is the request channel until
 // Carol provides them; then add both to the "Quem cuida dos seus dados" section.
-const lastUpdated = '25 de dezembro de 2026';
+const lastUpdated = '30 de dezembro de 2026';
 const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobre os meus dados (LGPD).');
 ---
 
@@ -41,6 +41,7 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
     <h2>O que o app coleta</h2>
     <ul class="seo-list">
       <li>Nome, sobrenome, e-mail e a senha de acesso (a senha é guardada cifrada, ninguém a vê).</li>
+      <li>Data de nascimento, telefone e Instagram, se você preencher ou corrigir no seu perfil.</li>
       <li>Foto de perfil, se você escolher uma.</li>
       <li>
         O seu plano: dietas, substituições e metas que a {siteMeta.professionalName} prepara
