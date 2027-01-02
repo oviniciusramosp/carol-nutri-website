@@ -7,7 +7,7 @@ import { instagramHref, siteMeta, whatsappHref } from '../lib/site';
 // TODO: the controller's CNPJ (or CPF, if Carol works as a natural person) and a
 // privacy e-mail are not on the site yet. WhatsApp is the request channel until
 // Carol provides them; then add both to the "Quem cuida dos seus dados" section.
-const lastUpdated = '30 de dezembro de 2026';
+const lastUpdated = '2 de janeiro de 2027';
 const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobre os meus dados (LGPD).');
 ---
 
@@ -73,15 +73,16 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
         e os tipos de aviso que você escolheu receber. Ele é apagado ao desativar ou sair da conta.
       </li>
       <li>
-        Dados do app Saúde, só se você conectar o Apple Health no app: as suas noites de
+        Dados de saúde do celular, só se você conectar o Apple Health (iPhone) ou a Conexão Saúde, o
+        Health Connect do Google (Android), no app: as suas noites de
         sono (horários de dormir e acordar, tempo dormido e quantas vezes você acordou), as
         calorias que você queimou por dia e os seus treinos. A conexão vem desligada, e o cartão
-        em que você a liga diz o que é enviado. Ao desligar o Apple Health no Perfil, o que foi
+        em que você a liga diz o que é enviado. Ao desligar essa conexão no Perfil, o que foi
         enviado é apagado (sem internet, assim que o app voltar a se conectar).
       </li>
       <li>
         Quando algo falha no app: um registro técnico do erro, com a etapa e a tela em que
-        aconteceu, o tipo do erro, a versão do app e do iOS, a hora e quantas vezes se repetiu.
+        aconteceu, o tipo do erro, a versão do app e do sistema do celular, a hora e quantas vezes se repetiu.
         Ele não leva o seu nome nem o que você escreveu, e não é ligado à sua conta. Serve só para
         corrigir o problema e é apagado depois de 30 dias sem o erro se repetir.
       </li>
@@ -91,7 +92,7 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
       e não usa ferramentas de rastreamento ou de análise de terceiros.
     </p>
 
-    <h2>O que fica só no seu iPhone</h2>
+    <h2>O que fica só no seu celular</h2>
     <ul class="seo-list">
       <li>
         Apple Saúde: se você permitir, o app lê dados como peso, altura, composição corporal,
@@ -101,6 +102,13 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
         o sono, as calorias queimadas e os treinos vão para a {siteMeta.professionalName}
         enquanto o Apple Health estiver conectado no app. Você pode mudar essa permissão a qualquer momento em
         Ajustes → Saúde.
+      </li>
+      <li>
+        Conexão Saúde (Health Connect), no Android: se você permitir, o app lê o seu sono, os seus treinos e
+        as calorias que você queimou para mostrar o seu resumo, e grava nela a água, as calorias e os
+        nutrientes das refeições que você registra. O sono, as calorias queimadas e os treinos vão para a{' '}
+        {siteMeta.professionalName} enquanto a Conexão Saúde estiver ligada no app. Você pode mudar essa
+        permissão a qualquer momento nas configurações da Conexão Saúde.
       </li>
       <li>
         Siri e Atalhos: os pedidos de voz são tratados pela Apple, conforme a política dela. O app
@@ -122,8 +130,8 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
       </li>
     </ul>
     <p>
-      Nenhum dado do Apple Saúde é usado para publicidade, vendido ou compartilhado com terceiros,
-      nem guardado no iCloud pelo app.
+      Nenhum dado do Apple Saúde ou da Conexão Saúde é usado para publicidade, vendido ou compartilhado
+      com terceiros, e nenhum dado do Apple Saúde é guardado no iCloud pelo app.
     </p>
 
     <h2>Para que os dados são usados</h2>
@@ -217,7 +225,7 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
       prazo legal acima, porque a nutricionista é obrigada a guardá-lo. Os produtos que você abriu ou
       cadastrou, com a foto da embalagem, e os problemas que reportou neles também continuam com ela, mas perdem o seu nome e
       a ligação com você. Os dados que estão no
-      Apple Saúde, no seu iPhone, não são afetados. Se quiser voltar a usar o app, ela pode criar um
+      Apple Saúde ou na Conexão Saúde, no seu celular, não são afetados. Se quiser voltar a usar o app, ela pode criar um
       novo acesso para você.
     </p>
 
