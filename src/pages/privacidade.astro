@@ -7,7 +7,7 @@ import { instagramHref, siteMeta, whatsappHref } from '../lib/site';
 // TODO: the controller's CNPJ (or CPF, if Carol works as a natural person) and a
 // privacy e-mail are not on the site yet. WhatsApp is the request channel until
 // Carol provides them; then add both to the "Quem cuida dos seus dados" section.
-const lastUpdated = '30 de dezembro de 2026';
+const lastUpdated = '2 de janeiro de 2027';
 const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobre os meus dados (LGPD).');
 ---
 
@@ -34,8 +34,36 @@ const privacyRequestHref = whatsappHref('Olá, Carol! Quero fazer um pedido sobr
     <h2>Para quem é o app</h2>
     <p>
       O app é feito para os pacientes da {siteMeta.professionalName}. A conta é criada por ela,
-      durante o acompanhamento. Sem conta, qualquer pessoa pode ver o Feed com os conteúdos que
-      ela publica; nesse modo o app não pede nem guarda nenhum dado pessoal.
+      durante o acompanhamento. Sem conta, qualquer pessoa pode ver os conteúdos
+      que ela publica e usar alguns recursos, descritos a seguir.
+    </p>
+
+    <h2>Se você usa o app sem conta</h2>
+    <p>
+      Sem conta, o app não pede o seu nome nem o seu contato. As fotos da evolução, a água, os lembretes,
+      a dieta flexível que você cria e os dados do app Saúde ficam só no seu aparelho. Eles não são
+      enviados para a {siteMeta.professionalName} nem entram na cópia de segurança do aparelho. Se você
+      apagar o app, eles são apagados junto.
+    </p>
+    <ul class="seo-list">
+      <li>
+        Para mostrar a nota de um produto ou achar um alimento, o app envia o código de barras ou as
+        palavras que você buscou, sem guardar quem buscou.
+      </li>
+      <li>
+        Um produto só vai para a {siteMeta.professionalName} se você tocar em Enviar para a Carol. Vão o
+        código de barras, o nome, a marca, a nota, os dados do rótulo que você preencheu e a data, com um
+        código aleatório do app, que serve só para contar os envios do mês. Esse código não diz
+        quem você é. Os produtos enviados ficam com ela, para avaliação.
+      </li>
+      <li>
+        Se algo falhar, o registro técnico do erro, descrito abaixo, fica no aparelho. Ele só é enviado se
+        você entrar em uma conta.
+      </li>
+    </ul>
+    <p>
+      O restante desta política trata de quem tem conta. O que ela diz sobre o Open Food Facts, os seus
+      direitos, a segurança e este site vale para todos.
     </p>
 
     <h2>O que o app coleta</h2>
